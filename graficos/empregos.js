@@ -1,5 +1,5 @@
 async function empregos() {
-    const url = 'https://raw.githubusercontent.com/pmatjayme/api/refs/heads/main/paloma.json'
+    const url = 'https://raw.githubusercontent.com/timreis/api/refs/heads/main/vic.json'
     const res = await fetch(url)
     const dados = await res.json()
     const nomeX = Object.keys (dados)

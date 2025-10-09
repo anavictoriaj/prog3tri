@@ -1,4 +1,4 @@
-const url = 'https://raw.githubusercontent.com/pmatjayme/api/refs/heads/main/paloma.json'
+const url = 'https://raw.githubusercontent.com/timreis/api/refs/heads/main/vic.json'
 
 async function vizualizarInformacoesGlobais() {
     const res = await fetch(url)
@@ -6,7 +6,7 @@ async function vizualizarInformacoesGlobais() {
 
     const paragrafo = document.createElement('p')
     paragrafo.classList.add('graficos-container__texto')
-    paragrafo.innerHTML = `Em nossa sala, temos <span>${dados.Solteiro}</span> solteiros, enquanto que <span>${dados.Namorando}</span> estão namorando. Há <span>${dados.Enrolado}</span> enrolados. Por fim, temos <span>${dados.Fundo_poco}</span> no fundo do poço e <span>${dados.Casado}</span> casados.`
+    paragrafo.innerHTML = `As músicas mais ouvidas são: Em primeiro lugar, temos Das Arabia com <span>${dados.Das_Arabia}</span> milhões, já em segundo The Cypher Deffect com <span>${dados.The_Cypher_Deffect}</span> milhões, em terceiro Doce Veneno, <span>${dados.Doce_Veneno}</span> milhões. Por último, Nada Bom, num total de <span>${dados.Nada_Bom}</span> milhões de ouvintes.`
     const container = document.getElementById('graficos-container')
     container.appendChild(paragrafo);
 }
